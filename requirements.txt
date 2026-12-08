@@ -1,0 +1,7 @@
+# 本项目只使用 Python 标准库，不需要安装第三方包。
+# 保留此文件是为了说明依赖；执行 `pip install -r requirements.txt` 不会安装任何东西。
+#
+# 运行环境：
+#   Python >= 3.10
+#   Ollama >= 0.5（本机验证 0.40.21）
+#   模型：qwen2.5:1.5b-instruct
